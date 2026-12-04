@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXGAMWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.1.0-beta.24")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.1.0-beta.25")
 	],
 	targets: [
 		.target(name: "GXGAMWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXGAM",
-			url: "https://pkgs.genexus.dev/iOS/beta/GXGAM-5.1.0-beta.24.xcframework.zip",
-			checksum: "fa981023ef1a10752fe99ccc3c91af2f86778c9cf09d81124aae4b65999ce005"
+			url: "https://pkgs.genexus.dev/iOS/beta/GXGAM-5.1.0-beta.25.xcframework.zip",
+			checksum: "f7da872b4802d5ffb4bb0ad4dbb59926c52609550435c34f013325d02d88027a"
 		)
 	]
 )
